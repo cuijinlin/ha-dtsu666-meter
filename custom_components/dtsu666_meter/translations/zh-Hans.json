@@ -1,0 +1,65 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "正泰 DTSU666 (Modbus TCP)",
+        "description": "连接到通过 Modbus TCP 接入的正泰 DTSU666 电表（直连或通过 RS485 转 TCP 网关）。",
+        "data": {
+          "host": "主机 / IP 地址",
+          "port": "TCP 端口",
+          "slave_id": "Modbus 从站地址 / 单元 ID",
+          "scan_interval": "轮询间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到电表，请检查 IP 地址、端口和从站地址。",
+      "unknown": "未知错误"
+    },
+    "abort": {
+      "already_configured": "该电表已配置"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "DTSU666 选项设置",
+        "data": {
+          "scan_interval": "轮询间隔（秒）"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "voltage_l1_l2": { "name": "AB 线电压" },
+      "voltage_l2_l3": { "name": "BC 线电压" },
+      "voltage_l3_l1": { "name": "CA 线电压" },
+      "voltage_l1": { "name": "A 相电压" },
+      "voltage_l2": { "name": "B 相电压" },
+      "voltage_l3": { "name": "C 相电压" },
+      "current_l1": { "name": "A 相电流" },
+      "current_l2": { "name": "B 相电流" },
+      "current_l3": { "name": "C 相电流" },
+      "active_power_total": { "name": "总有功功率" },
+      "active_power_l1": { "name": "A 相有功功率" },
+      "active_power_l2": { "name": "B 相有功功率" },
+      "active_power_l3": { "name": "C 相有功功率" },
+      "reactive_power_total": { "name": "总无功功率" },
+      "reactive_power_l1": { "name": "A 相无功功率" },
+      "reactive_power_l2": { "name": "B 相无功功率" },
+      "reactive_power_l3": { "name": "C 相无功功率" },
+      "apparent_power_total": { "name": "总视在功率" },
+      "apparent_power_l1": { "name": "A 相视在功率" },
+      "apparent_power_l2": { "name": "B 相视在功率" },
+      "apparent_power_l3": { "name": "C 相视在功率" },
+      "power_factor_total": { "name": "总功率因数" },
+      "power_factor_l1": { "name": "A 相功率因数" },
+      "power_factor_l2": { "name": "B 相功率因数" },
+      "power_factor_l3": { "name": "C 相功率因数" },
+      "frequency": { "name": "电网频率" },
+      "energy_import_total": { "name": "正向有功总电能" },
+      "energy_export_total": { "name": "反向有功总电能" }
+    }
+  }
+}
