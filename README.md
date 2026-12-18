@@ -79,9 +79,9 @@ sensors instead of taking the whole device offline.
 
 - Home Assistant 2024.12+ (uses `entry.runtime_data`, `OptionsFlow` without
   passing the entry, modern typing).
-- `pymodbus` 3.9–3.11 — Home Assistant ships its own pinned version; the
+- `pymodbus` 3.9+ — Home Assistant ships its own pinned version; the
   integration decodes FLOAT32 with `struct` so it does not depend on the
-  pymodbus payload/converter API that changed across 3.9 → 3.11.
+  pymodbus payload/converter API that changed across 3.9 → 3.11+.
 
 ## Troubleshooting
 

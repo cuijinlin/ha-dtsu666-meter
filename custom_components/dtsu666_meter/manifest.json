@@ -8,6 +8,6 @@
   "issue_tracker": "https://github.com/Developer089/ha-dtsu666-meter/issues",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "requirements": ["pymodbus>=3.9,<3.12"],
+  "requirements": ["pymodbus>=3.9"],
   "dependencies": []
 }
